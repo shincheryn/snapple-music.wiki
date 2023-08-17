@@ -1,4 +1,4 @@
-Welcome to the apple-music wiki!
+# ## Welcome to the Apple Music Wiki!
 
 The following documentation is required for your group project.
 
