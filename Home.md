@@ -1,9 +1,6 @@
-# ## Welcome to the Apple Music Wiki!
+# Welcome to the Apple Music Wiki!
 
-The following documentation is required for your group project.
-
-Features List / MVP
-DataBase Schema (both tables and the diagram with relationships)
-User Stories
-Scrum Board (either Github projects or something like Trello/Asana/Habitica)
-Wire Frames (if you are making an original site)
+* [Features List & MVP](https://github.com/shincheryn/apple-music/wiki/1.-Features-List--&--MVP)
+* [Database Schema](https://github.com/shincheryn/apple-music/wiki/2.-DataBase-Schema)
+* [User Stories](https://github.com/shincheryn/apple-music/wiki/3.-User-Stories)
+* [Scrum Board](https://github.com/shincheryn/apple-music/wiki/4.-Scrum-Board)
