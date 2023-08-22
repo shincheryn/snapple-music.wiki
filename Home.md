@@ -1,7 +1,6 @@
 # Welcome to the Apple Music Wiki!
 
-## Live Link:
-
+## Live Link: https://apple-music.onrender.com/
 * [Backend API Documentation](https://github.com/shincheryn/apple-music/wiki/0.-Backend-API-Documentation)
 * [Features List & MVP](https://github.com/shincheryn/apple-music/wiki/1.-Features-List--&--MVP)
 * [Database Schema](https://github.com/shincheryn/apple-music/wiki/2.-DataBase-Schema)
