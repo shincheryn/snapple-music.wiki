@@ -1,6 +1,6 @@
-# Welcome to the Apple Music Wiki!
+# Welcome to the Snapple Music Wiki!
 
-## Live Link: https://apple-music.onrender.com/
+## Live Link: https://snapple-music.onrender.com/
 * [Backend API Documentation](https://github.com/shincheryn/apple-music/wiki/0.-Backend-API-Documentation)
 * [Features List & MVP](https://github.com/shincheryn/apple-music/wiki/1.-Features-List--&--MVP)
 * [Database Schema](https://github.com/shincheryn/apple-music/wiki/2.-DataBase-Schema)
