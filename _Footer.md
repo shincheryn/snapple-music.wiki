@@ -1,1 +1,1 @@
-Created by: [Edith Garcia Gomez](https://www.linkedin.com/in/edithgomezgarcia/), [Cheryn Shin](https://www.linkedin.com/in/cherynshin/), [Matthew Xu](www.linkedin.com/in/matthew-xu-3360a5176)
+Created by: [Edith Garcia Gomez](https://www.linkedin.com/in/edithgomezgarcia/), [Cheryn Shin](https://www.linkedin.com/in/cherynshin/), [Matthew Xu](https://www.linkedin.com/in/matthew-xu-3360a5176)
